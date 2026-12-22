@@ -1,0 +1,17 @@
+# Environments & secrets
+.env
+.env.*
+!.env.example
+
+# Local runtime data & cache
+data/
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
